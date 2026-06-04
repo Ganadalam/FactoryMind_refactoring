@@ -23,3 +23,17 @@
 2026-06-04 16:30:57.291 +09:00 [INF] FormMain 대시보드 UI 초기화 완료. 사용자: admin
 2026-06-04 16:31:03.177 +09:00 [WRN] 신규 위험 감지! 장비: M-004
 2026-06-04 16:31:07.045 +09:00 [INF] DataServiceBroker 종료.
+2026-06-04 17:41:26.410 +09:00 [INF] FactoryMind 애플리케이션 시작 중...
+2026-06-04 17:41:27.096 +09:00 [DBG] Registered SignalR Protocol: json, implemented by Microsoft.AspNetCore.SignalR.Protocol.JsonHubProtocol.
+2026-06-04 17:41:27.125 +09:00 [DBG] Hosting starting
+2026-06-04 17:41:27.198 +09:00 [INF] SignalR 브로드캐스터 시작
+2026-06-04 17:41:27.229 +09:00 [WRN] The WebRootPath was not found: C:\Users\KOSTA\Desktop\새 폴더 (7)\FactoryMind-fixed\bin\Debug\net8.0-windows\wwwroot. Static files may be unavailable.
+2026-06-04 17:41:27.331 +09:00 [INF] Now listening on: http://localhost:5050
+2026-06-04 17:41:27.331 +09:00 [DBG] Loaded hosting startup assembly FactoryMind
+2026-06-04 17:41:27.332 +09:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 17:41:27.332 +09:00 [INF] Hosting environment: Production
+2026-06-04 17:41:27.332 +09:00 [INF] Content root path: C:\Users\KOSTA\Desktop\새 폴더 (7)\FactoryMind-fixed\bin\Debug\net8.0-windows
+2026-06-04 17:41:27.334 +09:00 [DBG] Hosting started
+2026-06-04 17:41:28.387 +09:00 [INF] EF Core Database 초기화 완료 (Path: C:\Users\KOSTA\Desktop\새 폴더 (7)\FactoryMind-fixed\bin\Debug\net8.0-windows\factory_log.db)
+2026-06-04 17:41:28.439 +09:00 [INF] EF Core 오래된 로그 정리 완료. 0건 삭제
+2026-06-04 17:41:28.442 +09:00 [INF] 시작 시 자동 정리 완료 (보존 기간: 7일)

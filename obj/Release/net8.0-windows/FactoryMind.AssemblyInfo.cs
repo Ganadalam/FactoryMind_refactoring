@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FactoryMind")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2e9715c1b1588ec089c68017f00cc194969d1680")]
 [assembly: System.Reflection.AssemblyProductAttribute("FactoryMind")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FactoryMind")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

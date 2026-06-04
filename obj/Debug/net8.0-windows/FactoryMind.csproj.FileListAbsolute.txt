@@ -113,3 +113,4 @@ C:\Users\KOSTA\Desktop\새 폴더 (7)\FactoryMind-fixed\obj\Debug\net8.0-windows
 C:\Users\KOSTA\Desktop\새 폴더 (7)\FactoryMind-fixed\obj\Debug\net8.0-windows\FactoryMind.pdb
 C:\Users\KOSTA\Desktop\새 폴더 (7)\FactoryMind-fixed\obj\Debug\net8.0-windows\FactoryMind.genruntimeconfig.cache
 C:\Users\KOSTA\Desktop\새 폴더 (7)\FactoryMind-fixed\obj\Debug\net8.0-windows\ref\FactoryMind.dll
+C:\Users\KOSTA\Desktop\새 폴더 (7)\FactoryMind-fixed\obj\Debug\net8.0-windows\FactoryMind.sourcelink.json
