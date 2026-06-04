@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FactoryMind.csproj" />
+  <Project Path="FactoryMind.Tests/FactoryMind.Tests.csproj" />
+</Solution>

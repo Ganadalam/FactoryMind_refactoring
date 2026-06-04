@@ -1,0 +1,25 @@
+2026-06-04 16:30:39.728 +09:00 [INF] FactoryMind 애플리케이션 시작 중...
+2026-06-04 16:30:41.306 +09:00 [DBG] Registered SignalR Protocol: json, implemented by Microsoft.AspNetCore.SignalR.Protocol.JsonHubProtocol.
+2026-06-04 16:30:41.376 +09:00 [DBG] Hosting starting
+2026-06-04 16:30:41.651 +09:00 [INF] SignalR 브로드캐스터 시작
+2026-06-04 16:30:41.692 +09:00 [WRN] The WebRootPath was not found: C:\Users\KOSTA\Desktop\새 폴더 (7)\FactoryMind-fixed\bin\Debug\net8.0-windows\wwwroot. Static files may be unavailable.
+2026-06-04 16:30:41.834 +09:00 [INF] Now listening on: http://localhost:5050
+2026-06-04 16:30:41.834 +09:00 [DBG] Loaded hosting startup assembly FactoryMind
+2026-06-04 16:30:41.834 +09:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-04 16:30:41.835 +09:00 [INF] Hosting environment: Production
+2026-06-04 16:30:41.835 +09:00 [INF] Content root path: C:\Users\KOSTA\Desktop\새 폴더 (7)\FactoryMind-fixed\bin\Debug\net8.0-windows
+2026-06-04 16:30:41.838 +09:00 [DBG] Hosting started
+2026-06-04 16:30:46.164 +09:00 [INF] EF Core Database 초기화 완료 (Path: C:\Users\KOSTA\Desktop\새 폴더 (7)\FactoryMind-fixed\bin\Debug\net8.0-windows\factory_log.db)
+2026-06-04 16:30:46.223 +09:00 [INF] EF Core 오래된 로그 정리 완료. 0건 삭제
+2026-06-04 16:30:46.228 +09:00 [INF] 시작 시 자동 정리 완료 (보존 기간: 7일)
+2026-06-04 16:30:54.210 +09:00 [INF] 로그인 시도 - 사용자 ID: admin
+2026-06-04 16:30:54.447 +09:00 [WRN] 로그인 실패 - 사용자 ID: admin
+2026-06-04 16:30:56.268 +09:00 [INF] 로그인 시도 - 사용자 ID: admin
+2026-06-04 16:30:56.423 +09:00 [INF] 로그인 성공 - 사용자 ID: admin, 권한: Admin
+2026-06-04 16:30:57.164 +09:00 [INF] EF Core 오래된 로그 정리 완료. 0건 삭제
+2026-06-04 16:30:57.164 +09:00 [INF] 자동 데이터 정리 완료 (보존 기간: 7일)
+2026-06-04 16:30:57.173 +09:00 [INF] DataServiceBroker 시작. 현재 모드: Mock
+2026-06-04 16:30:57.174 +09:00 [INF] TCP 네트워크 서비스가 시작되었습니다. (Port: 5000)
+2026-06-04 16:30:57.291 +09:00 [INF] FormMain 대시보드 UI 초기화 완료. 사용자: admin
+2026-06-04 16:31:03.177 +09:00 [WRN] 신규 위험 감지! 장비: M-004
+2026-06-04 16:31:07.045 +09:00 [INF] DataServiceBroker 종료.

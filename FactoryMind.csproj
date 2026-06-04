@@ -1,0 +1,59 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <RootNamespace>FactoryMind</RootNamespace>
+    <AssemblyName>FactoryMind</AssemblyName>
+    <ApplicationIcon />
+    <Nullable>enable</Nullable>
+    <LangVersion>12</LangVersion>
+    <DefaultItemExcludes>$(DefaultItemExcludes);FactoryMind.Tests\**</DefaultItemExcludes>
+    <!-- OpenTK는 net8.0-windows 환경에서 NU1701 호환성 경고가 발생하지만 런타임에 문제없음 -->
+    <NoWarn>$(NoWarn);NU1701</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- appsettings.json을 빌드 출력 디렉토리에 항상 복사 -->
+    <Content Include="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- SQLite 로컬 DB 저장 (Phase 2) -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.0" />
+    <!-- 고도화 패키지 (엑셀 및 차트) -->
+    <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+    <PackageReference Include="ClosedXML" Version="0.102.2" />
+    <PackageReference Include="MQTTnet" Version="4.3.1.873" />
+    <PackageReference Include="QuestPDF" Version="2026.5.0" />
+    <PackageReference Include="ScottPlot.WinForms" Version="5.0.35" />
+    <!-- 아키텍처 개선 (DI & 로깅) -->
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.0" />
+    <PackageReference Include="Serilog" Version="3.1.1" />
+    <PackageReference Include="Serilog.Extensions.Logging" Version="8.0.0" />
+    <PackageReference Include="Serilog.Sinks.File" Version="5.0.0" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="5.0.1" />
+    <!-- EF Core (Phase 2) -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.0" />
+    <!-- ASP.NET Core (Phase 3 Web Dashboard) -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <!--
+    LiveCharts.WinForms: 차트 패키지 (선택적 사용)
+    현재 MVP는 GDI+ 스파크라인을 내장했으므로 아래 패키지는 확장 시 추가하세요.
+
+    설치 명령:
+      dotnet add package LiveChartsCore.SkiaSharpView.WinForms
+      dotnet add package SkiaSharp.Views.WindowsForms
+  -->
+
+</Project>
