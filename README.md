@@ -492,32 +492,6 @@ FactoryMind/
 
 ---
 
-// ## 🔍 코드 리뷰 노트
-
-//> 코드와 문서 간 불일치 및 개선 여지 — 향후 리팩토링 참고용
-
-//| 위치 | 분류 | 내용 |
-//|------|------|------|
-//| `IDataLogRepository.cs` 주석 | ⚠️ 오탈자 | `"SQLiteDataLogRepository가 기본 구현체"` → 실제 DI 등록은 `EfDataLogRepository` |
-//| `SQLiteDataLogRepository.cs` | 📝 Dead code | DI에 등록되지 않은 raw ADO.NET 구현체. 이전 구현 버전으로 보이며 현재는 미사용 상태 |
-//| `EfDataLogRepository.Dispose()` | ⚠️ 미구현 | `// No-op for now` 상태. DbContext는 `using` 블록으로 관리되어 기능 문제는 없으나 명시적 정리 권장 |
-//| `FactoryMind.Tests/UnitTest1.cs` | 📝 빈 테스트 | `Test1()` 메서드가 비어있음. 스캐폴딩 잔재로 삭제 또는 실제 테스트 추가 권장 |
-//| `DataServiceBroker.Stop()` | ⚠️ 잠재적 버그 | `_activeService`가 MQTT가 아닌 상태에서도 `_mqttService.Dispose()`를 무조건 호출함. 현재는 `IDisposable`이 //`_mqttClient` 해제만 하므로 기능 문제는 없으나, 이후 MQTT 서비스 재사용 시 문제 소지 있음 |
-//| `SignalRBroadcaster` | 📝 설계 메모 | `DataReceived` 이벤트 기반이 아닌 **1초 고정 폴링** 방식으로 웹 클라이언트에 브로드캐스트. 데이터 소스 갱신 주기와 무관하게 항상 1초마다 전송함 |
-//| `PurgeOldRecordsAsync` 중복 호출 | ⚠️ 설계 메모 | 앱 시작 시 `Program.cs`에서 1회 + `FormMain` 생성 시 즉시 1회, 총 2회 연속 실행됨. 기능 문제는 없으나 중복임 |
-//| `StartNetworkService()` 로그 | 📝 오탈자 | 모드에 무관하게 항상 `"TCP 네트워크 서비스가 시작되었습니다"` 로 고정 출력됨. 실제 활성 모드를 반영하지 않음 |
-//| 사이드바 버전 표기 | 📝 하드코딩 | `FormMain` 사이드바 하단에 `"v1.1.0  SQLite"` 가 하드코딩됨. EF Core 구현으로 전환됐으나 레이블은 미갱신 |
-//| `User.Password` 주석 | ⚠️ 오탈자 | `// Plaintext for simplicity in this demo` 주석이 남아있음. 실제로는 BCrypt 해시 저장이므로 주석 삭제 필요 |
-//| `KpiCard` "위험 장비 수" 단위 | 📝 하드코딩 | `Unit = "대  (70℃ 초과)"` 로 하드코딩됨. `AlertTemperature`가 변경돼도 카드 단위 표기는 갱신되지 않음 |
-//| 알림 센터 심각도 분류 | 📝 README 누락 | `FormAlertCenter`는 온도 기준으로 3단계 분류함: 정보(≥70℃) / 경고(≥75℃) / 위험(≥90℃). README에 미언급 |
-//| `FormAlertCenter` 읽음 상태 | 📝 설계 메모 | 읽음 상태는 메모리에만 유지됨. 앱 재시작 또는 알림 센터 폼을 닫고 다시 열면 전체 미읽음으로 초기화됨 |
-//| `FormManualInput` DI | 📝 추상화 누락 | `IMachineDataService`가 아닌 구체 타입 `DataServiceBroker`를 직접 주입받음. 인터페이스 원칙에서 벗어남 |
-//| TCP 제어 명령 | 📝 누락 | `FormMachineManager`에 `RESET` 명령이 존재함. README에는 `STOP`/`COOL` 두 가지만 언급됨 |
-//| 데이터 내보내기 | 📝 누락 | `FormLog`에 CSV 내보내기 기능이 별도로 존재함. README에는 `FormMain`의 Excel(`.xlsx`) 내보내기만 언급됨 |
-//| `MachineData` 설계 | 📝 의도 설명 필요 | `sealed record`지만 센서값(`Temperature` 등)은 `set` 허용 — in-place 업데이트로 GC 부하를 줄이는 의도적 설계 (코드 주석에 명시됨) |
-
----
-
 <div align="center">
   <sub>Built with .NET 8 · WinForms · ASP.NET Core · SignalR · EF Core · MQTT · QuestPDF · BCrypt</sub>
 </div>
